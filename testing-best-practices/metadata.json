@@ -1,0 +1,9 @@
+{
+  "title": "Testing Best Practices for React Applications",
+  "version": "1.0.0",
+  "organization": "DMS Portal",
+  "abstract": "Comprehensive testing guidelines for React applications focusing on DOM-first testing, accessibility, and maintainability. These rules ensure high-quality unit tests that catch bugs early and provide confidence in code changes.",
+  "lastUpdated": "2026-03-10",
+  "authors": ["DMS Development Team"],
+  "tags": ["testing", "react", "unit-test", "best-practices", "react-testing-library"]
+}
